@@ -2,4 +2,6 @@
 
 Podline is a podcast app for iPhone and Mac. This is where the Mac app's downloads and updates live.
 
-The first release isn't out yet. When it is, you'll find it under [Releases](https://github.com/mattbirchler/Podline-releases/releases).
+**[Download Podline for Mac](https://github.com/mattbirchler/Podline-releases/releases/latest/download/Podline.dmg)**
+
+It's an early beta, and it needs macOS 26.1 or later. What's new in each version is under [Releases](https://github.com/mattbirchler/Podline-releases/releases).
