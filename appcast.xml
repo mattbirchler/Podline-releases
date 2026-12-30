@@ -3,5 +3,18 @@
   <channel>
     <title>Podline</title>
     <language>en</language>
+    <item>
+      <title>Podline 0.1</title>
+      <pubDate>Wed, 30 Dec 2026 23:32:13 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Podline is on the Mac! It&#x27;s the same app you have on your iPhone, with a bit more room.</p>
+<ul><li>Your player sits right next to Up Next, so what&#x27;s playing and what&#x27;s coming are always on screen together.</li><li>Everything syncs through iCloud. Your shows, your queue, and your spot in each episode are the same on your iPhone and your Mac.</li><li>Close the window and it keeps playing. Your keyboard&#x27;s media keys work too.</li><li>Updates install through the app, or pick Check for Updates in the Podline menu.</li></ul>
+<p>This is an early beta, so expect a few rough edges. If something breaks, please let me know!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-2/Podline-0.1-2.zip" type="application/octet-stream" sparkle:edSignature="KSZ1U1kKEux19wKEvNUkHI2jaih7L2CAsdI9fjDtBkc2OA33lpd0Z6O50tyuzFJA1V0NpItWCbblW1CoM93MCg==" length="9463536"/>
+    </item>
   </channel>
 </rss>
