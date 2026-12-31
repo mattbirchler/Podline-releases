@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Thu, 31 Dec 2026 01:18:21 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This update is all about how your shows sound.</p>
+<ul><li>Some shows were playing quieter than they should have, and that&#x27;s fixed. It affected shows recorded in mono, like The Talk Show, even with Level Voices off. They&#x27;ll be noticeably louder now, so watch your volume the first time.</li><li>Level Voices does a better job of keeping every show at the same volume. It also changes good-sounding shows less than it used to, and adds a lot less distortion.</li><li>Shorten Pauses now adjusts to how loud each show is. It saves a bit more time on most shows, and it&#x27;s more careful with soft voices in quiet recordings.</li></ul>
+<p>This is still an early beta. If anything sounds off, let me know the episode and roughly where it happened!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-4/Podline-0.1-4.zip" type="application/octet-stream" sparkle:edSignature="cURZ2Ro4ScWBI6Avc2PxIymE+D63G1Do1VONr+5mNSMkN02RDmesB3zZQqxHqdKvLhTUohN7kV4FVOdPgQrvCg==" length="9531854"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Thu, 31 Dec 2026 00:48:15 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
