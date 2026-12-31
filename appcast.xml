@@ -5,6 +5,20 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Thu, 31 Dec 2026 20:56:54 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This update is mostly feedback from early users, so thank you!</p>
+<ul><li>Up Next shows which podcast each episode is from, and titles get two lines.</li><li>Swipe between chapters, bookmarks, notes and the transcript with two fingers on your trackpad.</li><li>Importing an OPML file puts recent episodes in your Inbox instead of filling Up Next and downloading everything. Shows that haven&#x27;t posted in 60 days are left out.</li><li>Speed, Shorten Pauses and Level Voices are in Settings too, as the defaults for every show.</li><li>Clips have a solid progress bar, and the Podline logo is out of the title&#x27;s way.</li><li>Delete after playing explains what it does.</li></ul>
+<p>This is also the first Mac version with anonymous stats, so I can see how much people listen and which features they use. It never includes your shows, your episodes or anything you type, and you can turn it off at the bottom of Settings, under Privacy.</p>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-8/Podline-0.1-8.zip" type="application/octet-stream" sparkle:edSignature="mfQCkI3YOf1M11wx6HnmW64NdIXJQDNg4ciRu7i7NuDUh1MxUAYsv/kDk/uwC8rgYLz9gXEYyydYb5xk7WzaBQ==" length="11190484"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Thu, 31 Dec 2026 15:47:29 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
