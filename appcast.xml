@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Thu, 31 Dec 2026 14:26:44 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This update gives you something to look at in Search, and lets you find that one thing somebody said.</p>
+<ul><li>Search opens on the most popular podcasts right now, and you can narrow them down by topic. It also has the episodes people are playing, and clicking one opens its notes.</li><li>You can search the transcript of the episode you&#x27;re listening to. It marks every match, and the arrows (or Return) go from one to the next.</li><li>&quot;Only on Wi-Fi&quot; is now &quot;Hotspot downloads&quot;, which is off until you turn it on. It keeps whatever you had before.</li><li>There&#x27;s a Feedback section at the bottom of Settings. It starts an email to me.</li><li>The bar on the Up Next card keeps its chapter lines in the part you&#x27;ve already heard.</li></ul>
+<p>This is still an early beta, so if anything&#x27;s off, please use the new Feedback button to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-6/Podline-0.1-6.zip" type="application/octet-stream" sparkle:edSignature="9btZQa/5I/VFOoBU28vaSTU+EuiD1yNe00v51nekjR/KorjCHfTAy8UaDH09GSiB6wYh4DpUK0DqeJeoR0QFCA==" length="9758440"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Thu, 31 Dec 2026 02:11:35 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
