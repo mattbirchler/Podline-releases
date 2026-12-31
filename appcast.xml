@@ -5,6 +5,20 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Thu, 31 Dec 2026 00:48:15 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>You can now pick which shows go first in Up Next.</p>
+<ul><li>In the Library, open Where new episodes go. If a few of your shows go to the top or bottom of Up Next, drag one onto another to put them in order. New episodes will land in that order, whichever came out last.</li><li>It only decides where new episodes land. Anything already in Up Next stays where you put it.</li><li>You can unsubscribe right from the Library now. Right-click a show and pick Unsubscribe. It always asks first.</li></ul>
+<p>If you use Podline on your iPhone too, update it to build 24 so both follow the same order.</p>
+<p>This is still an early beta, so if something breaks, please let me know!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-3/Podline-0.1-3.zip" type="application/octet-stream" sparkle:edSignature="hgVDHm0vyUryPohoF6nJnOTFeXTgTBLnHkgH0JKwb9kW1rCWJbZ42JCY43RT2HWSNusgxYmYJhVSS6O7Q4DtAQ==" length="9519045"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Wed, 30 Dec 2026 23:32:13 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
