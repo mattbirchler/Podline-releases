@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Thu, 31 Dec 2026 02:11:35 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This update cleans up how progress looks in Up Next.</p>
+<ul><li>The progress bars are thinner now, and they&#x27;re all the same green. The player&#x27;s bar is slimmer too.</li><li>You can still drag the player&#x27;s bar to move around, and it still shows your chapters.</li></ul>
+<p>This is still an early beta. If the thinner bar is harder to grab, please let me know!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-5/Podline-0.1-5.zip" type="application/octet-stream" sparkle:edSignature="iLwIboMInKCKeyd8X8xLn/hKD1nkWxwtDWDVh1Tm7zYoYBXMEN0NkNVglI99jpcUnkNjchML8MKJQ+T9hI7vBg==" length="9533426"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Thu, 31 Dec 2026 01:18:21 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
