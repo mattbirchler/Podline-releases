@@ -5,6 +5,20 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Thu, 31 Dec 2026 15:47:29 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This update is all about the transcript. It now follows along word by word while you listen.</p>
+<ul><li>The word being said is marked in yellow, what&#x27;s been said is bright, and the rest waits its turn. It&#x27;s the same look as the clips you share.</li><li>The text is bigger, the times have their own column, and the page keeps up by itself.</li><li>Scroll away and it stops, so you can read in peace. Click &quot;Follow along&quot; to go back to where you are, or click any line to listen from there.</li></ul>
+<p>It&#x27;s at its best with transcripts made on your own devices, because those know when every word was said. When a show has its own, the words are a close guess, and long paragraphs light up a sentence at a time instead.</p>
+<p>This is still an early beta. If the yellow feels early or late with your headphones, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-7/Podline-0.1-7.zip" type="application/octet-stream" sparkle:edSignature="47fOCqHJTaWxQMQGWdXsvc4EeYi9BsRmPvxs9FtRQHOg/oYf33mrJ8+wjzAImI+CGnsiHXQrva8yE1BmcYajCQ==" length="9873945"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Thu, 31 Dec 2026 14:26:44 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
