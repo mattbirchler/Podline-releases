@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Fri, 01 Jan 2027 23:51:19 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Podline has themes now!</p>
+<ul><li>There are 10 of them in Settings, down near the bottom: Classic, Pride, Trans pride, Sunset, Ocean, Bubblegum, Arcade, Forest, Solo and Ink. Pick one and the colors change all over the app. They all work in light and dark.</li><li>Shows without any artwork have a first letter that&#x27;s easier to read.</li></ul>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-13/Podline-0.1-13.zip" type="application/octet-stream" sparkle:edSignature="4EQVu6k0UEfClEwsrgjzA0+QN1SGYjowXqjdch4nWebvR4Ilsh80m//bAtw3kvUEh8bhnablaPrG5Ku3kXdgCg==" length="11563329"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Fri, 01 Jan 2027 21:55:21 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
