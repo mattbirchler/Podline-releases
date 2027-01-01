@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Fri, 01 Jan 2027 16:16:53 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>A few things you asked for in this one.</p>
+<ul><li>Always dark: there&#x27;s a new switch in Settings that keeps Podline dark, even when your Mac is in light mode.</li><li>Chapters in the transcript: when an episode has both, each chapter&#x27;s name is now a heading above the words it starts with. Click one to jump there.</li><li>Backups now include the chapters Podline made for you, so restoring one doesn&#x27;t mean making them all over again.</li><li>New people get a proper welcome: a hello, how the Inbox works, and some popular shows to add. You won&#x27;t see it if you already have shows.</li><li>Longer explanations in Settings no longer get cut off.</li></ul>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-9/Podline-0.1-9.zip" type="application/octet-stream" sparkle:edSignature="Ov4/J7NZJ8mEn5QYq8kDirPy3yD78a4xiKZ2nIRF9lM8JC1ukFC9EzS+be76w1ZLEOq/YNhsPktcZ4AcSF7IAA==" length="11420194"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Thu, 31 Dec 2026 20:56:54 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
