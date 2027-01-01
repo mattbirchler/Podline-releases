@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Fri, 01 Jan 2027 16:50:31 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This one is all about playback picking up where you left off.</p>
+<ul><li>Switching headphones or speakers no longer sends you back to an earlier spot in the episode.</li><li>When you pause, your spot is sent to your other devices right away.</li><li>Pausing now turns the sound off completely, so a paused Podline uses less power.</li></ul>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-10/Podline-0.1-10.zip" type="application/octet-stream" sparkle:edSignature="7e6nQd3Xz91wbn6uShzmF7uRXki7hw1TTEUT+PHvLeJbiSR4yybhhj30sIM2+eK9AvUMDmDTzR3rX+qBnxkuBA==" length="11434110"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Fri, 01 Jan 2027 16:16:53 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
