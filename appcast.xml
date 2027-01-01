@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Fri, 01 Jan 2027 21:07:11 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This one lets you copy a whole transcript.</p>
+<ul><li>Copy transcript is next to the search field in the transcript, and in an episode&#x27;s menu. You get everything that was said, with chapters and speakers when they&#x27;re known, ready to paste wherever you like. The episode doesn&#x27;t have to be playing.</li><li>If Podline is still working on a transcript, it copies what it has so far and tells you.</li><li>Unsubscribing on one device now clears that show&#x27;s episodes and bookmarks everywhere, so subscribing again is a fresh start.</li></ul>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-11/Podline-0.1-11.zip" type="application/octet-stream" sparkle:edSignature="RkKTnbq5o5mWMbzo5ynOrDptY92o8C5+Uxl4/NybPqjchdjna0Ij71qJCnzEaNfkhtas+px1Eu8DegPbsKELAQ==" length="11455206"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Fri, 01 Jan 2027 16:50:31 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
