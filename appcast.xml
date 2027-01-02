@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Sat, 02 Jan 2027 12:14:48 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Automatic chapters are part of Podline Pro now, on the Mac too.</p>
+<ul><li>&quot;Make chapters with AI&quot; in Settings is locked until you sign in with Pro. Each set of chapters costs real money to make, so this one had to move.</li><li>Chapters you already have aren&#x27;t going anywhere, and neither are the ones shows come with.</li><li>Pro is bought in the iPhone app, and it&#x27;s still making its way out to testers. Once you have it, &quot;I already have Pro&quot; in Settings signs this Mac in.</li></ul>
+<p>Nothing else on your Mac is locked. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-16/Podline-0.1-16.zip" type="application/octet-stream" sparkle:edSignature="72Vqhi2tkQ8sUdDns449mWOenhYN2ncXiw4/hZkXD1ze8q/QvSsjXi2yFJpM/zl+il175TKRBYmYqqs8TCxCBw==" length="12000986"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Sat, 02 Jan 2027 03:50:02 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
