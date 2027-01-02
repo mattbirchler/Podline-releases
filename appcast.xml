@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Sat, 02 Jan 2027 13:06:15 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>A tiny one. Automatic chapters are made on a new server now, and this update is what points your Mac at it.</p>
+<ul><li>If you&#x27;re signed in with Pro and &quot;Make chapters with AI&quot; is on, chapters should keep showing up like before.</li><li>Nothing else has changed, and chapters you already have stay put.</li></ul>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-17/Podline-0.1-17.zip" type="application/octet-stream" sparkle:edSignature="zS6L6T12yP6MVtglUSTHgUXB0D+mqvNGenliZc0zJevbOEy1pkpaKzh3sG6wcUvSEkkd/NHwBfnBRj1xEI/oBQ==" length="12000941"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Sat, 02 Jan 2027 12:14:48 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
