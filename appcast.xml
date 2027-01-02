@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Sat, 02 Jan 2027 03:11:39 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>This one gets Podline ready for Pro. Nothing is for sale yet, and nothing on your Mac is locked.</p>
+<ul><li>There&#x27;s a Podline Pro card at the top of Settings that shows what Pro will be: Shorten Pauses, Level Voices, automatic chapters and sync between your devices.</li><li>Pro will be bought in the iPhone app. Once you have it, &quot;I already have Pro&quot; signs this Mac in with an email code or a passkey, and it syncs through Podline Sync. Until then it stays on iCloud, same as before.</li><li>Two spellings of the same feed address now count as one show when your devices sync.</li><li>Privacy and Terms links are at the bottom of Settings.</li></ul>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-14/Podline-0.1-14.zip" type="application/octet-stream" sparkle:edSignature="PkGKo/zqdWYd4RjP7tBDfOHev6Aj9h+heRN5zps5kIb2vezY0GT8bgPeW7bGp0t7ZY8aXBrdOOZdZ+wDvEAOAQ==" length="11990920"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Fri, 01 Jan 2027 23:51:19 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
