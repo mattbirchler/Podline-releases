@@ -5,6 +5,19 @@
     <language>en</language>
     <item>
       <title>Podline 0.1</title>
+      <pubDate>Sat, 02 Jan 2027 03:50:02 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>A small one: the player&#x27;s controls are laid out better.</p>
+<ul><li>The play and skip buttons have more room.</li><li>Speed and the sleep timer are in a row of their own under them, and they&#x27;re much bigger, so they&#x27;re easier to click.</li></ul>
+<p>This is still an early beta. If anything looks off, please use the Feedback button in Settings to tell me!</p>
+      ]]></description>
+      <enclosure url="https://github.com/mattbirchler/Podline-releases/releases/download/mac-v0.1-15/Podline-0.1-15.zip" type="application/octet-stream" sparkle:edSignature="2G47Z43Er5sNwr5BwUep7LYnr3Tg29tZC48ZGj4pqfgwPnimrT5HUl/LUvvozU533FyfHS4YFedgzDo6gi75Cg==" length="11992591"/>
+    </item>
+    <item>
+      <title>Podline 0.1</title>
       <pubDate>Sat, 02 Jan 2027 03:11:39 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
       <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
